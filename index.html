@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="레드 캠페이너스 — 당신의 한 방울이 누군가의 내일이 됩니다. 헌혈 참여 캠페인 사이트." />
+  <title>레드 캠페이너스 · 헌혈 캠페인</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">🩸</span>
+        <span class="brand-name">레드 캠페이너스<em>RED CAMPAIGNERS</em></span>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#why">헌혈이 필요한 이유</a>
+        <a href="#types">혈액형 적합성</a>
+        <a href="#steps">헌혈 절차</a>
+        <a href="#check">자격 체크</a>
+        <a href="#events">캠페인</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#check">헌혈 참여하기</a>
+      <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">전국 헌혈 참여 캠페인</p>
+        <h1>당신의 한 방울이<br /><span class="accent">누군가의 내일</span>이 됩니다</h1>
+        <p class="lead">
+          단 15분의 나눔으로 최대 3명의 생명을 살릴 수 있습니다.
+          레드 캠페이너스와 함께 오늘, 생명을 나누는 캠페인에 동참하세요.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#check">지금 헌혈 참여하기</a>
+          <a class="btn btn-ghost btn-lg" href="#why">왜 헌혈일까요?</a>
+        </div>
+        <ul class="hero-trust">
+          <li><strong>16세</strong> 이상 참여 가능</li>
+          <li><strong>15분</strong>이면 충분</li>
+          <li><strong>최대 3명</strong>의 생명</li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="drop">
+          <svg class="drop-svg" viewBox="0 -960 960 960" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <linearGradient id="dropGrad" x1="0" y1="0" x2="0.85" y2="1">
+                <stop offset="0%" stop-color="#e63946" />
+                <stop offset="100%" stop-color="#8f0f19" />
+              </linearGradient>
+            </defs>
+            <path d="M480-80q-137 0-228.5-94T160-408q0-100 79.5-217.5T480-880q161 137 240.5 254.5T800-408q0 140-91.5 234T480-80Z" fill="url(#dropGrad)" />
+            <path d="M491-200q12-1 20.5-9.5T520-230q0-14-9-22.5t-23-7.5q-41 3-87-22.5T343-375q-2-11-10.5-18t-19.5-7q-14 0-23 10.5t-6 24.5q17 91 80 130t127 35Z" fill="#ffffff" opacity="0.28" />
+          </svg>
+          <div class="drop-text">
+            <div class="drop-count" data-count="3">0</div>
+            <div class="drop-label">생명을 살리는<br />한 번의 헌혈</div>
+          </div>
+        </div>
+        <div class="pulse-ring"></div>
+      </div>
+    </div>
+    <div class="hero-wave" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="stats" aria-label="헌혈 현황">
+    <div class="container stats-grid">
+      <div class="stat">
+        <div class="stat-num" data-count="1" data-suffix="분마다">0</div>
+        <p>누군가 수혈을 필요로 합니다</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="8" data-suffix="명 중 1명">0</div>
+        <p>일생에 한 번 이상 수혈을 받습니다</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="35" data-suffix="일">0</div>
+        <p>적혈구가 보관될 수 있는 최대 기간</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="0" data-suffix="% 대체 불가">0</div>
+        <p>혈액을 대신할 인공 물질은 없습니다</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why ===== -->
+  <section class="section" id="why">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">WHY BLOOD</p>
+        <h2>헌혈이 필요한 이유</h2>
+        <p class="section-sub">혈액은 오직 사람으로부터만 얻을 수 있으며, 인공적으로 만들거나 오래 저장할 수 없습니다.</p>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <div class="card-ico">⏳</div>
+          <h3>저장 기간이 짧아요</h3>
+          <p>적혈구는 최대 35일, 혈소판은 단 5일만 보관됩니다. 꾸준한 헌혈만이 혈액 부족을 막습니다.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🧪</div>
+          <h3>대체할 수 없어요</h3>
+          <p>수많은 의학 발전에도 혈액을 대신할 물질은 개발되지 않았습니다. 생명의 원천은 오직 헌혈뿐입니다.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🚑</div>
+          <h3>응급 상황에 필수예요</h3>
+          <p>대형 사고, 수술, 백혈병·암 치료 등 예측할 수 없는 순간에 혈액이 즉시 필요합니다.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">💪</div>
+          <h3>내 건강에도 좋아요</h3>
+          <p>헌혈 전 무료 건강검진을 받고, 혈액 수치를 점검할 수 있습니다. 나눔과 건강을 함께 챙기세요.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Blood types ===== -->
+  <section class="section section-alt" id="types">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">COMPATIBILITY</p>
+        <h2>혈액형 적합성</h2>
+        <p class="section-sub">내 혈액형을 선택하면 누구에게 줄 수 있고 누구에게 받을 수 있는지 확인할 수 있어요.</p>
+      </header>
+
+      <div class="type-picker" role="tablist" aria-label="혈액형 선택">
+        <button class="type-btn is-active" data-type="A+" role="tab">A+</button>
+        <button class="type-btn" data-type="A-" role="tab">A−</button>
+        <button class="type-btn" data-type="B+" role="tab">B+</button>
+        <button class="type-btn" data-type="B-" role="tab">B−</button>
+        <button class="type-btn" data-type="O+" role="tab">O+</button>
+        <button class="type-btn" data-type="O-" role="tab">O−</button>
+        <button class="type-btn" data-type="AB+" role="tab">AB+</button>
+        <button class="type-btn" data-type="AB-" role="tab">AB−</button>
+      </div>
+
+      <div class="type-result">
+        <div class="type-col">
+          <h3>🎁 줄 수 있는 대상 <span class="type-tag give">DONATE TO</span></h3>
+          <ul id="give-list" class="type-list"></ul>
+        </div>
+        <div class="type-col">
+          <h3>🤝 받을 수 있는 대상 <span class="type-tag receive">RECEIVE FROM</span></h3>
+          <ul id="receive-list" class="type-list"></ul>
+        </div>
+      </div>
+      <p class="type-note">💡 <strong>O−</strong>형은 모두에게 줄 수 있는 <em>만능 공혈자</em>, <strong>AB+</strong>형은 모두에게 받을 수 있는 <em>만능 수혈자</em>입니다. (적혈구 기준)</p>
+    </div>
+  </section>
+
+  <!-- ===== Steps ===== -->
+  <section class="section" id="steps">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">PROCESS</p>
+        <h2>헌혈은 이렇게 진행돼요</h2>
+        <p class="section-sub">처음이어도 괜찮아요. 전 과정은 약 30분, 실제 채혈은 10~15분이면 끝납니다.</p>
+      </header>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">1</div>
+          <h3>신분 확인 & 문진</h3>
+          <p>신분증을 지참하고 건강 상태를 확인하는 문진표를 작성합니다.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">2</div>
+          <h3>건강 검진</h3>
+          <p>혈압, 체온, 혈액 비중(빈혈) 등 간단한 사전 검사를 받습니다.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">3</div>
+          <h3>채혈</h3>
+          <p>편안한 자세로 10~15분간 헌혈을 진행합니다. 전문 인력이 함께합니다.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">4</div>
+          <h3>휴식 & 기념품</h3>
+          <p>수분과 간식으로 10분 이상 충분히 휴식하고 헌혈증서를 받습니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Eligibility check ===== -->
+  <section class="section section-alt" id="check">
+    <div class="container check-wrap">
+      <header class="section-head">
+        <p class="eyebrow">SELF-CHECK</p>
+        <h2>헌혈 자격 셀프 체크</h2>
+        <p class="section-sub">몇 가지 질문으로 오늘 헌혈이 가능한지 미리 확인해 보세요. (참고용이며 최종 판정은 현장 문진으로 이뤄집니다.)</p>
+      </header>
+
+      <form class="check-form" id="check-form">
+        <fieldset class="check-row">
+          <legend>나이가 만 16세 이상 69세 이하인가요?</legend>
+          <label><input type="radio" name="age" value="yes" required /> 예</label>
+          <label><input type="radio" name="age" value="no" /> 아니오</label>
+        </fieldset>
+        <fieldset class="check-row">
+          <legend>체중이 남성 50kg / 여성 45kg 이상인가요?</legend>
+          <label><input type="radio" name="weight" value="yes" required /> 예</label>
+          <label><input type="radio" name="weight" value="no" /> 아니오</label>
+        </fieldset>
+        <fieldset class="check-row">
+          <legend>최근 2개월 이내에 헌혈한 적이 <strong>없나요</strong>? (전혈 기준)</legend>
+          <label><input type="radio" name="interval" value="yes" required /> 예, 없어요</label>
+          <label><input type="radio" name="interval" value="no" /> 최근에 했어요</label>
+        </fieldset>
+        <fieldset class="check-row">
+          <legend>오늘 몸 상태가 건강하고 충분히 수면·식사를 했나요?</legend>
+          <label><input type="radio" name="health" value="yes" required /> 예</label>
+          <label><input type="radio" name="health" value="no" /> 아니오</label>
+        </fieldset>
+        <fieldset class="check-row">
+          <legend>최근 감기약·항생제 복용, 발치, 문신·시술이 <strong>없었나요</strong>?</legend>
+          <label><input type="radio" name="meds" value="yes" required /> 예, 없어요</label>
+          <label><input type="radio" name="meds" value="no" /> 있었어요</label>
+        </fieldset>
+        <button type="submit" class="btn btn-primary btn-lg">결과 확인하기</button>
+      </form>
+
+      <div class="check-result" id="check-result" hidden>
+        <div class="check-result-inner">
+          <div class="check-emoji" id="check-emoji">🎉</div>
+          <h3 id="check-title"></h3>
+          <p id="check-desc"></p>
+          <a class="btn btn-primary" href="#events">가까운 헌혈의 집 찾기</a>
+          <button type="button" class="btn btn-ghost" id="check-retry">다시 체크하기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Events / Campaign ===== -->
+  <section class="section" id="events">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">CAMPAIGN</p>
+        <h2>진행 중인 캠페인</h2>
+        <p class="section-sub">함께하면 더 따뜻해집니다. 레드 캠페이너스가 준비한 이벤트에 참여하세요.</p>
+      </header>
+      <div class="events">
+        <article class="event">
+          <div class="event-badge">진행중</div>
+          <h3>🌱 첫 헌혈 챌린지</h3>
+          <p>생애 첫 헌혈에 도전하는 분께 한정판 굿즈와 헌혈 스타터 키트를 드립니다.</p>
+          <span class="event-date">2026.07.01 ~ 08.31</span>
+        </article>
+        <article class="event">
+          <div class="event-badge">진행중</div>
+          <h3>🔥 릴레이 헌혈단</h3>
+          <p>친구·동료와 3인 이상 팀을 이뤄 헌혈하면 팀 전원에게 추가 리워드를 지급합니다.</p>
+          <span class="event-date">상시 진행</span>
+        </article>
+        <article class="event">
+          <div class="event-badge event-badge--soon">예정</div>
+          <h3>🎓 캠퍼스 헌혈버스</h3>
+          <p>전국 대학 캠퍼스를 찾아가는 이동 헌혈 캠페인. 우리 학교 신청도 받습니다.</p>
+          <span class="event-date">2026.09 오픈 예정</span>
+        </article>
+      </div>
+
+      <div class="locate">
+        <h3>🏠 가까운 헌혈의 집 찾기</h3>
+        <p>혈액원(지역)을 선택하거나 센터명·주소로 검색해 전국 헌혈의 집을 찾아보세요.</p>
+        <div class="locate-controls">
+          <select id="region-select" aria-label="혈액원 선택"></select>
+          <input type="search" id="center-search" placeholder="🔍 센터명 · 지역 · 주소 검색" aria-label="헌혈의 집 검색" />
+        </div>
+        <p class="locate-count" id="locate-count"></p>
+        <div class="locate-list" id="locate-list" role="list"></div>
+        <p class="locate-empty" id="locate-empty" hidden>검색 결과가 없습니다. 다른 키워드로 검색해 보세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section-alt" id="faq">
+    <div class="container container-narrow">
+      <header class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>자주 묻는 질문</h2>
+      </header>
+      <div class="faq" id="faq-list">
+        <details class="faq-item">
+          <summary>헌혈하면 몸에 무리가 가지 않나요?</summary>
+          <p>건강한 성인이라면 헌혈로 빠져나간 혈액량은 하루~이틀이면 회복됩니다. 헌혈 전 건강검진으로 안전을 확인하며, 충분한 수분 섭취와 휴식을 권장합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>얼마나 자주 헌혈할 수 있나요?</summary>
+          <p>전혈 헌혈은 남성 8주, 여성 8주 간격(연 최대 5회), 혈장·혈소판 성분헌혈은 2주 간격으로 가능합니다. 종류에 따라 다르니 현장에서 안내받으세요.</p>
+        </details>
+        <details class="faq-item">
+          <summary>헌혈 전에 무엇을 준비해야 하나요?</summary>
+          <p>신분증을 꼭 지참하고, 전날 충분히 자고 헌혈 당일 식사를 거르지 마세요. 물을 넉넉히 마시면 채혈이 수월합니다.</p>
+        </details>
+        <details class="faq-item">
+          <summary>헌혈증서는 어디에 쓰나요?</summary>
+          <p>본인이나 가족이 수혈받을 때 수혈비용 공제에 사용할 수 있고, 필요한 환자에게 기부할 수도 있습니다. 소중히 보관하세요.</p>
+        </details>
+        <details class="faq-item">
+          <summary>문신이나 시술을 받으면 헌혈할 수 없나요?</summary>
+          <p>문신·반영구 시술·피어싱 후에는 일정 기간(보통 6개월~1년) 헌혈이 제한될 수 있습니다. 최근 시술 이력은 문진 시 반드시 알려주세요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA banner ===== -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <h2>오늘, 생명을 나누는 캠페이너가 되어주세요</h2>
+      <p>당신의 참여 하나가 헌혈 문화를 바꿉니다. 지금 시작하세요.</p>
+      <a class="btn btn-white btn-lg" href="#check">헌혈 참여하기</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">🩸</span>
+        <div>
+          <strong>레드 캠페이너스</strong>
+          <p>당신의 한 방울이 누군가의 내일이 됩니다.</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="#why">헌혈의 이유</a>
+        <a href="#types">혈액형 적합성</a>
+        <a href="#steps">헌혈 절차</a>
+        <a href="#check">자격 체크</a>
+        <a href="#events">캠페인</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer-note">
+        본 사이트는 헌혈 문화 확산을 위한 캠페인 예시 페이지입니다.<br />
+        정확한 헌혈 정보와 예약은 대한적십자사 혈액관리본부 등 공식 기관을 이용하세요.
+      </p>
+      <p class="footer-copy">© 2026 RED CAMPAIGNERS. 헌혈은 사랑입니다.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
